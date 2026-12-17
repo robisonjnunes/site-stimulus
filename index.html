@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instituto Stimulus | Centro de desenvolvimento, autonomia e vida adulta</title>
+<meta name="claude:search" content="Site institucional de um centro de desenvolvimento, autonomia e vida adulta para jovens e adultos. O visitante escolhe por onde começar, conhece a rotina, os pilares de trabalho, a roda de qualidade de vida e as unidades, e envia uma mensagem pelo WhatsApp. Visual acolhedor em ameixa, rosa, verde-água e amarelo, com fotos em círculos e títulos em serifa.">
+<meta name="description" content="Instituto Stimulus, em Tatuí (SP): um espaço para acolher jovens e adultos com atrasos no desenvolvimento, com rotina, propósito, autonomia e pertencimento.">
+<meta property="og:title" content="Instituto Stimulus">
+<meta property="og:description" content="Centro de desenvolvimento, autonomia e vida adulta em Tatuí (SP).">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- TOPO -->
+<header class="topo" id="topo">
+  <a href="#inicio" class="topo-logo" aria-label="Instituto Stimulus, início">
+    <img src="assets/instituto-stimulus.svg" alt="Instituto Stimulus">
+  </a>
+  <nav class="menu" id="menu" aria-label="Menu principal">
+    <a href="#instituto">O Instituto</a>
+    <a href="#rotina">Um dia aqui</a>
+    <a href="#pilares">Pilares</a>
+    <a href="#qualidade">Qualidade de vida</a>
+    <a href="#rede">Rede Stimulus</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato" class="btn btn-roxo btn-sm">Agende uma visita</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-txt">
+    <p class="saudacao"><span id="saudacao">Olá</span>, seja bem-vindo e bem-vinda.</p>
+    <h1>Que bom que<br>você <em>chegou</em>.</h1>
+    <p class="hero-rot">Aqui, cada pessoa tem lugar para <span class="rot" id="rot" aria-live="polite">aprender</span>.</p>
+    <p class="hero-sub">Um espaço feito para acolher jovens e adultos com atrasos no desenvolvimento, com rotina, propósito, autonomia e pertencimento.</p>
+    <div class="facil"><b>Em palavras simples:</b> o Instituto Stimulus é um lugar para jovens e adultos aprenderem, fazerem amigos e ganharem mais independência.</div>
+
+    <div class="portas">
+      <p class="portas-titulo">Por onde você quer começar?</p>
+      <div class="portas-lista" role="tablist">
+        <button class="porta" data-porta="familia" role="tab" aria-selected="false">
+          <span class="porta-ico" style="--c:var(--rosa)"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+          <span><b>Sou da família</b><small>quero entender e conhecer</small></span>
+        </button>
+        <button class="porta" data-porta="participante" role="tab" aria-selected="false">
+          <span class="porta-ico" style="--c:var(--teal)"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>
+          <span><b>Sou eu quem vai participar</b><small>quero saber como é aqui</small></span>
+        </button>
+        <button class="porta" data-porta="parceiro" role="tab" aria-selected="false">
+          <span class="porta-ico" style="--c:var(--roxo)"><svg viewBox="0 0 24 24"><path d="M3 12l4-4 5 3 5-3 4 4-9 7z"/></svg></span>
+          <span><b>Sou profissional ou parceiro</b><small>quero conhecer o modelo</small></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-bolhas" aria-hidden="true">
+    <div class="bolha b-foto b1" style="background-image:url(assets/img/inst-2.jpg)"></div>
+    <div class="bolha b-foto b2" style="background-image:url(assets/img/inst-1.jpg)"></div>
+    <div class="bolha b-foto b3" style="background-image:url(assets/img/inst-3.jpg)"></div>
+    <div class="bolha b-cor b4" style="--c:var(--rosa)"></div>
+    <div class="bolha b-cor b5" style="--c:var(--amarelo)"></div>
+    <div class="bolha b-cor b6" style="--c:var(--roxo)"></div>
+    <div class="bolha b-cor b7" style="--c:var(--ciano)"></div>
+    <div class="bolha b-cor b8" style="--c:var(--azul)"></div>
+    <div class="bolha b-cor b9" style="--c:var(--teal)"></div>
+  </div>
+</section>
+
+<!-- BOAS-VINDAS PERSONALIZADAS -->
+<section class="carta" id="carta" hidden aria-live="polite">
+  <div class="carta-box" data-carta="familia">
+    <button class="carta-fechar" aria-label="Fechar">×</button>
+    <p class="kicker">Para a família</p>
+    <h2>Vocês não precisam <em>recomeçar do zero</em>.</h2>
+    <p>Sabemos que a chegada da vida adulta traz novas perguntas. O ambiente lúdico de uma clínica infantil deixa de fazer sentido, e é natural querer um lugar onde seu filho ou sua filha se sinta parte, com pessoas da mesma fase da vida.</p>
+    <p>O Instituto nasceu dessa escuta. Separamos o caminho que mais ajuda as famílias a entender o nosso trabalho:</p>
+    <div class="trilha">
+      <a href="#migrar">Por que sair da clínica infantil?</a>
+      <a href="#rotina">Como é um dia aqui</a>
+      <a href="#qualidade">O que buscamos</a>
+      <a href="#duvidas">Perguntas frequentes</a>
+      <a href="#contato" class="destaque">Agendar uma visita</a>
+    </div>
+  </div>
+  <div class="carta-box" data-carta="participante">
+    <button class="carta-fechar" aria-label="Fechar">×</button>
+    <p class="kicker">Para você</p>
+    <h2>Oi! Este lugar <em>também é seu</em>.</h2>
+    <p class="grande">Aqui você pode aprender coisas novas, conversar, fazer amigos, cozinhar, pintar, se movimentar e treinar coisas do dia a dia, como cuidar do seu dinheiro e fazer compras.</p>
+    <p class="grande">Você escolhe os seus objetivos junto com a gente. O que é importante para você é importante para nós.</p>
+    <div class="trilha">
+      <a href="#rotina">Como é o dia</a>
+      <a href="#labvida">O LabVida</a>
+      <a href="#pilares">O que tem para fazer</a>
+      <a href="#contato" class="destaque">Falar com a gente</a>
+    </div>
+  </div>
+  <div class="carta-box" data-carta="parceiro">
+    <button class="carta-fechar" aria-label="Fechar">×</button>
+    <p class="kicker">Para profissionais, convênios e parceiros</p>
+    <h2>Um trabalho <em>complementar</em> ao cuidado médico.</h2>
+    <p>O Instituto se apoia no Modelo de Qualidade de Vida de Schalock e Verdugo, com objetivos funcionais definidos a partir de avaliação individualizada e revisão periódica do projeto de vida. A articulação interdisciplinar respeita consentimento, privacidade e limites profissionais.</p>
+    <div class="trilha">
+      <a href="#qualidade">Base conceitual</a>
+      <a href="#pilares">Os sete pilares</a>
+      <a href="#rede">A rede Stimulus</a>
+      <a href="#parceiros">Parcerias e convênios</a>
+      <a href="#contato" class="destaque">Conversar com a equipe</a>
+    </div>
+  </div>
+</section>
+
+<div class="fita " aria-hidden="true"><div class="fita-trilho"><span>aprender</span><i></i><span>conviver</span><i></i><span>trabalhar</span><i></i><span>escolher</span><i></i><span>criar</span><i></i><span>pertencer</span><i></i><span>crescer</span><i></i><span>aprender</span><i></i><span>conviver</span><i></i><span>trabalhar</span><i></i><span>escolher</span><i></i><span>criar</span><i></i><span>pertencer</span><i></i><span>crescer</span><i></i></div></div>
+<!-- O INSTITUTO -->
+<section class="secao" id="instituto">
+  <div class="wrap grid-2 alinhar-c">
+    <div class="revelar">
+      <p class="kicker">Por que existimos</p>
+      <h2>Uma demanda crescente<br>e <em>pouco assistida</em>.</h2>
+      <p class="lead">Jovens e adultos com atrasos no desenvolvimento muitas vezes já não se encaixam no fluxo e na dinâmica de uma clínica infantil. Faltava um lugar pensado para essa fase da vida.</p>
+      <p>O Instituto Stimulus nasce para oferecer um ambiente e um direcionamento compatíveis com essa faixa etária, com suporte contínuo e foco em quem a pessoa quer ser.</p>
+      <div class="facil"><b>Em palavras simples:</b> crianças e adultos precisam de lugares diferentes. O Instituto foi feito para jovens e adultos.</div>
+    </div>
+    <figure class="foto-arredondada revelar">
+      <img src="assets/img/inst-4.jpg" alt="Jovem conversando com a psicóloga em uma sala acolhedora" loading="lazy">
+      <figcaption>Imagem produzida por inteligência artificial*</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <p class="kicker centro revelar">O nosso objetivo</p>
+    <h3 class="titulo-centro revelar">Que cada pessoa possa <em>viver plenamente</em> em sociedade.</h3>
+    <div class="objetivos">
+      <div class="obj revelar" style="--c:var(--teal)"><span class="obj-ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M10 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></span><b>Conviver</b><p>Participar da vida em sociedade com segurança e pertencimento.</p></div>
+      <div class="obj revelar" style="--c:var(--rosa)"><span class="obj-ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span><b>Conversar</b><p>Fazer parte de rodas de conversa e se expressar.</p></div>
+      <div class="obj revelar" style="--c:var(--roxo)"><span class="obj-ico"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V5h8v3"/></svg></span><b>Trabalhar</b><p>Desenvolver habilidades para ingressar no mercado de trabalho.</p></div>
+      <div class="obj revelar" style="--c:var(--amarelo-esc)"><span class="obj-ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/></svg></span><b>Ser independente</b><p>Realizar com autonomia as atividades da vida diária.</p></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="italia revelar">
+      <div class="italia-mapa" aria-hidden="true">
+        <svg viewBox="0 0 200 120"><path class="rota" d="M20 95 C 70 20, 130 20, 182 40"/><circle cx="20" cy="95" r="6" fill="#fade69"/><circle cx="182" cy="40" r="6" fill="#f44d92"/><text x="20" y="114" text-anchor="middle">Tatuí</text><text x="182" y="62" text-anchor="middle">Brescia</text></svg>
+      </div>
+      <div>
+        <p class="kicker amarelo">Referência internacional</p>
+        <p class="italia-txt">Para estruturar o projeto com excelência, <b>Roberta Florencio</b> e a psicóloga <b>Isabela Del Fiol</b> fizeram uma imersão em <em>Brescia, na Itália</em>, em busca de aprofundamento técnico, referências e modelos de intervenção adequados a esse público.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUE MIGRAR -->
+<section class="secao secao-areia" id="migrar">
+  <div class="wrap">
+    <p class="kicker centro revelar">Uma nova fase pede um novo lugar</p>
+    <h2 class="centro revelar">Por que migrar da<br><em>clínica infantil</em>?</h2>
+    <p class="lead centro estreito revelar">A adolescência inaugura um novo ciclo de demandas emocionais, sociais e comportamentais, que exige abordagens compatíveis com essa etapa.</p>
+
+    <div class="fases revelar">
+      <div class="fases-chave" role="tablist" aria-label="Comparar fases">
+        <button role="tab" aria-selected="true" data-fase="antes">Na clínica infantil</button>
+        <button role="tab" aria-selected="false" data-fase="depois">No Instituto</button>
+        <span class="fases-cursor" aria-hidden="true"></span>
+      </div>
+      <div class="fases-paineis">
+        <div class="fase-painel ativo" data-painel="antes">
+          <ul class="lista-bolinha">
+            <li>Ambiente lúdico, pensado para crianças</li>
+            <li>Foco na estimulação de base</li>
+            <li>Convivência com uma faixa etária muito diferente</li>
+            <li>Pouco espaço para temas da vida adulta, como identidade, afetividade e independência</li>
+          </ul>
+          <p class="fase-nota">Na adolescência surgem questões ligadas à construção da identidade, à afetividade, à regulação emocional diante das pressões sociais e à busca por independência. Nesse momento, o ambiente lúdico se torna insuficiente para promover o amadurecimento esperado.</p>
+        </div>
+        <div class="fase-painel" data-painel="depois">
+          <ul class="lista-bolinha">
+            <li>Espaço de pertencimento adequado à idade</li>
+            <li>Foco em competências funcionais e autodeterminação</li>
+            <li>Preparação efetiva para a vida adulta</li>
+            <li>Convivência comunitária e protagonismo social</li>
+          </ul>
+          <p class="fase-nota">A migração direciona o foco da estimulação de base para aquilo que a pessoa precisa para viver bem a vida adulta, com voz ativa nas próprias escolhas.</p>
+        </div>
+      </div>
+    </div>
+    <div class="facil centro-box"><b>Em palavras simples:</b> quando a gente cresce, precisa de um lugar com pessoas da mesma idade e atividades de adulto.</div>
+  </div>
+</section>
+
+<!-- UM DIA AQUI -->
+<section class="secao" id="rotina">
+  <div class="wrap">
+    <p class="kicker revelar">Um dia no Instituto</p>
+    <div class="grid-2 topo-secao">
+      <h2 class="revelar">Uma rotina com<br><em>propósito</em>.</h2>
+      <p class="lead revelar">Os turnos são estruturados em <b>quatro horas</b>. Cada momento tem uma intenção, e a previsibilidade ajuda todo mundo a se sentir seguro. Toque em cada etapa para conhecer o dia.</p>
+    </div>
+
+    <div class="dia revelar">
+      <div class="dia-trilho" role="tablist" aria-label="Momentos do dia">
+        <span class="dia-progresso" id="diaProgresso"></span>
+        <button class="dia-ponto ativo" role="tab" aria-selected="true" data-momento="0"><i style="--c:var(--amarelo)"></i><span>Chegada</span></button>
+        <button class="dia-ponto" role="tab" aria-selected="false" data-momento="1"><i style="--c:var(--teal)"></i><span>Aprender</span></button>
+        <button class="dia-ponto" role="tab" aria-selected="false" data-momento="2"><i style="--c:var(--rosa)"></i><span>Fazer juntos</span></button>
+        <button class="dia-ponto" role="tab" aria-selected="false" data-momento="3"><i style="--c:var(--ciano)"></i><span>À mesa</span></button>
+        <button class="dia-ponto" role="tab" aria-selected="false" data-momento="4"><i style="--c:var(--roxo)"></i><span>Descanso</span></button>
+      </div>
+      <div class="dia-cena">
+        <div class="dia-foto" id="diaFoto" style="background-image:url(assets/img/inst-2.jpg)"></div>
+        <div class="dia-texto">
+          <p class="dia-num" id="diaNum">Momento 1 de 5</p>
+          <h3 id="diaTitulo">Acolhimento e convivência mediada</h3>
+          <p id="diaDesc">A chegada é o momento de cumprimentar, contar como cada um está e se organizar para o dia, com a mediação da equipe para que todos participem.</p>
+          <div class="dia-ctrl">
+            <button class="btn btn-linha btn-sm" id="diaAnt" aria-label="Momento anterior">←</button>
+            <button class="btn btn-roxo btn-sm" id="diaPlay">▶ Passear pelo dia</button>
+            <button class="btn btn-linha btn-sm" id="diaProx" aria-label="Próximo momento">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="facil"><b>Em palavras simples:</b> o dia aqui tem 4 horas. A gente chega, aprende, faz atividades juntos, come junto e descansa.</div>
+  </div>
+</section>
+
+<!-- PILARES -->
+<section class="secao secao-roxo" id="pilares">
+  <div class="wrap">
+    <p class="kicker amarelo revelar">Como trabalhamos</p>
+    <h2 class="revelar">Sete pilares para<br>uma <em>vida inteira</em>.</h2>
+    <div class="pilares">
+      <article class="pilar revelar" style="--c:var(--amarelo)">
+        <span class="pilar-n">01</span><h3>Projeto de vida</h3>
+        <p>Metas de desenvolvimento pessoal definidas a partir de avaliação funcional, interesses, prioridades da própria pessoa e diálogo com sua rede de apoio.</p>
+      </article>
+      <article class="pilar revelar" style="--c:var(--rosa)">
+        <span class="pilar-n">02</span><h3>Psicoterapia</h3>
+        <p>Saúde mental articulando convivência, autonomia, relações, educação, sexualidade, lazer e participação produtiva, com revisão periódica do projeto de vida.</p>
+      </article>
+      <article class="pilar revelar" style="--c:var(--ciano)">
+        <span class="pilar-n">03</span><h3>Inserção no mercado de trabalho</h3>
+        <p>Habilidades funcionais e atividades produtivas como pintura, costura e culinária, com foco em planejamento, responsabilidade, colaboração e valorização das capacidades.</p>
+      </article>
+      <article class="pilar revelar" style="--c:var(--teal)">
+        <span class="pilar-n">04</span><h3>Psicopedagogia</h3>
+        <p>Aprendizagem funcional e aplicada à vida adulta, para além da alfabetização tradicional e dos conteúdos escolares convencionais.</p>
+      </article>
+      <article class="pilar revelar" style="--c:var(--azul)">
+        <span class="pilar-n">05</span><h3>Psicomotricidade e atividade física</h3>
+        <p>Consciência corporal, controle motor e coordenação, com atividades adaptadas às condições, preferências e indicações clínicas de cada participante.</p>
+      </article>
+      <article class="pilar revelar" style="--c:var(--rosa)">
+        <span class="pilar-n">06</span><h3>Oficinas de criação</h3>
+        <p>Autonomia e autoestima por meio da expressão artística, respeitando preferências e necessidades de suporte de cada integrante.</p>
+      </article>
+      <a class="pilar pilar-lab revelar" href="#labvida" style="--c:var(--amarelo)">
+        <span class="pilar-n">07</span><h3>LabVida</h3>
+        <p>Treinamento de habilidades cotidianas para a independência. Experimente abaixo ↓</p>
+      </a>
+    </div>
+    <div class="facil escuro"><b>Em palavras simples:</b> aqui tem conversa com psicólogo, aulas, artes, exercícios, treino para trabalhar e treino para cuidar da própria vida.</div>
+  </div>
+</section>
+
+<!-- LABVIDA -->
+<section class="secao secao-amarela" id="labvida">
+  <div class="wrap grid-2 alinhar-c">
+    <div class="revelar">
+      <p class="kicker roxo">Pilar 07 · LabVida</p>
+      <h2>Cada conquista<br><em>conta</em>.</h2>
+      <p class="lead">No LabVida, a independência é treinada na prática: organização pessoal e doméstica, dinheiro, compras, autocuidado, mobilidade, tecnologia e rotina.</p>
+      <p>Toque nas habilidades e veja como pequenas conquistas vão enchendo a vida de cor.</p>
+      <div class="habilidades" id="habilidades">
+        <button class="hab" data-cor="#1fb09d">Organização pessoal</button>
+        <button class="hab" data-cor="#f44d92">Organização da casa</button>
+        <button class="hab" data-cor="#671c61">Manejo de dinheiro</button>
+        <button class="hab" data-cor="#2ebbc3">Fazer compras</button>
+        <button class="hab" data-cor="#9ab9d5">Autocuidado</button>
+        <button class="hab" data-cor="#1fb09d">Mobilidade</button>
+        <button class="hab" data-cor="#f44d92">Uso de tecnologia</button>
+        <button class="hab" data-cor="#671c61">Planejar a rotina</button>
+      </div>
+    </div>
+    <div class="pote-wrap revelar">
+      <div class="pote" id="pote" aria-hidden="true"></div>
+      <p class="pote-msg" id="poteMsg" aria-live="polite">Toque em uma habilidade para começar</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUALIDADE DE VIDA -->
+<section class="secao" id="qualidade">
+  <div class="wrap grid-2 alinhar-c">
+    <div class="revelar">
+      <p class="kicker">Base conceitual</p>
+      <h2>O que significa<br><em>viver bem</em>?</h2>
+      <p class="lead">Nosso trabalho se orienta pelo <b>Modelo de Qualidade de Vida de Schalock e Verdugo</b>: oito dimensões que se influenciam umas às outras.</p>
+      <p>Elas orientam a definição de objetivos funcionais e a avaliação individualizada de resultados, sempre considerando as prioridades da própria pessoa.</p>
+      <div class="dimensao-info" id="dimInfo" aria-live="polite">
+        <b id="dimNome">Toque em uma dimensão</b>
+        <p id="dimDesc">Cada círculo da roda representa uma parte da vida que importa.</p>
+      </div>
+    </div>
+    <div class="roda-wrap revelar">
+      <div class="roda" id="roda">
+        <div class="roda-centro"><span>Qualidade<br>de vida</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENTORNO -->
+<section class="secao secao-areia" id="entorno">
+  <div class="wrap">
+    <p class="kicker revelar">Um cuidado que vai além das paredes</p>
+    <h2 class="revelar">Preparar a pessoa<br>e também o <em>entorno</em>.</h2>
+    <div class="entorno">
+      <figure class="entorno-foto revelar">
+        <img src="assets/img/inst-3.jpg" alt="Jovens jogando um jogo de tabuleiro com a equipe ao lado do cronograma do LabVida" loading="lazy">
+        <figcaption>Imagem produzida por inteligência artificial*</figcaption>
+      </figure>
+      <div class="cartao revelar">
+        <div class="trio"><span>Casa</span><span>Trabalho</span><span>Rede social</span></div>
+        <p>O meio social pode ser fator de proteção ou de risco, dependendo de como acontece a inserção desses jovens. O trabalho é uma via de mão dupla: o jovem desenvolve habilidades sociais e funcionais para transitar com segurança pelos espaços domésticos, profissionais e comunitários, enquanto o entorno é sensibilizado e adaptado para uma inclusão efetiva e respeitosa.</p>
+      </div>
+      <div class="cartao revelar">
+        <h3>Sexualidade, afetividade e relações</h3>
+        <p>Educação contínua, apropriada à idade e à compreensão individual: conhecimento do corpo, privacidade, consentimento, limites, relacionamentos afetivos, proteção contra abusos e exercício responsável de direitos, com respeito à identidade, à dignidade e à autonomia de cada pessoa.</p>
+      </div>
+    </div>
+    <div class="facil"><b>Em palavras simples:</b> a gente ajuda a pessoa a viver bem em casa, no trabalho e com os amigos. E ajuda as pessoas em volta a receber bem também.</div>
+  </div>
+</section>
+
+<!-- REDE STIMULUS -->
+<section class="secao" id="rede">
+  <div class="wrap">
+    <p class="kicker revelar">O Grupo Stimulus</p>
+    <div class="grid-2 topo-secao">
+      <h2 class="revelar">Uma rede de cuidado<br>que cresce com a <em>pessoa</em>.</h2>
+      <div class="revelar">
+        <p class="lead">A história começa em 2014, em Tatuí, com uma clínica multidisciplinar dedicada ao cuidado de crianças e adultos.</p>
+        <p>A escuta atenta às famílias revelou novas necessidades, e cada uma delas deu origem a uma resposta especializada. Por trás das três unidades está o propósito de <b>Roberta Florencio</b>, proprietária e musicoterapeuta neurológica: unir qualificação técnica e escuta ativa para transformar o acompanhamento clínico em resultados concretos no dia a dia de cada paciente e de sua família.</p>
+      </div>
+    </div>
+
+    <!-- linha do tempo -->
+    <div class="linha revelar">
+      <div class="linha-item" style="--c:var(--teal)"><span class="linha-ano">2014</span><b>Terapias Integradas</b><small>Crianças e adultos</small></div>
+      <div class="linha-item" style="--c:var(--rosa)"><span class="linha-ano">2023</span><b>Terapias Intensivas</b><small>Crianças e pré-adolescentes</small></div>
+      <div class="linha-item" style="--c:var(--roxo)"><span class="linha-ano">Novo</span><b>Instituto Stimulus</b><small>Jovens e adultos</small></div>
+    </div>
+
+    <!-- jornada -->
+    <div class="jornada revelar">
+      <div class="jornada-cab">
+        <p class="kicker amarelo">A jornada do paciente</p>
+        <h3>Do primeiro sinal à <em>vida adulta</em>, sem rupturas.</h3>
+        <p>As unidades funcionam de forma articulada. Quando surge uma nova necessidade, a família é orientada e encaminhada dentro da mesma rede, com histórico e equipe alinhados.</p>
+      </div>
+      <ol class="jornada-passos">
+        <li style="--c:var(--teal)"><b>Acompanhamento integrado</b><span>Atendimentos semanais articulados entre especialidades, conforme a necessidade de cada caso.</span></li>
+        <li style="--c:var(--verde)"><b>Identificação precoce</b><span>Ao perceber sinais de atraso, a equipe comunica a família e orienta a avaliação neuropsicológica, que pode ser feita pela neuropsicóloga do próprio corpo clínico.</span></li>
+        <li style="--c:var(--rosa)"><b>Intervenção intensiva</b><span>Com a confirmação de um transtorno do neurodesenvolvimento, a família recebe suporte integral, incluindo a terapia ABA.</span></li>
+        <li style="--c:var(--amarelo)"><b>Transição para a vida adulta</b><span>Na adolescência, o foco migra para competências funcionais, autodeterminação e participação social, aqui no Instituto.</span></li>
+      </ol>
+    </div>
+
+    <!-- unidades -->
+    <div class="unidades revelar">
+      <div class="unidades-abas" role="tablist" aria-label="Unidades do Grupo Stimulus">
+        <button role="tab" aria-selected="true" data-unidade="integ" style="--c:var(--teal)">Terapias Integradas</button>
+        <button role="tab" aria-selected="false" data-unidade="intens" style="--c:var(--rosa)">Terapias Intensivas</button>
+        <button role="tab" aria-selected="false" data-unidade="pedia" style="--c:var(--rosa)">PediaSuit</button>
+        <button role="tab" aria-selected="false" data-unidade="caes" style="--c:var(--rosa)">Denver e Tiana</button>
+      </div>
+
+      <div class="unidade ativo" data-unidade-painel="integ">
+        <div class="grid-2">
+          <div>
+            <span class="selo" style="--c:var(--teal)">Desde 2014</span>
+            <h3>Especialidades que trabalham <em>juntas</em>.</h3>
+            <p>Atendimentos na área da saúde, independentes e semanais, para crianças e adultos. A abordagem integrada contempla diferentes especialidades conforme a necessidade de cada caso, com atendimentos articulados entre áreas como psicopedagogia, fonoaudiologia e psicologia.</p>
+            <p>Os profissionais promovem <b>discussões de caso e reuniões multiprofissionais com as famílias</b>, para alinhar condutas, compartilhar evoluções e orientar a continuidade do trabalho em casa e na escola.</p>
+            <div class="chips"><span>Psicologia</span><span>Terapia Ocupacional</span><span>Fonoaudiologia</span><span>Fisioterapia</span><span>Musicoterapia</span><span>Psicopedagogia</span><span>Neuropsicologia</span></div>
+            <p class="pequeno"><b>Modalidades:</b> atendimento particular e por convênios de saúde.</p>
+          </div>
+          <div class="galeria g4">
+            <img src="assets/img/integ-sala2.jpg" alt="Sala de atendimento" loading="lazy">
+            <img src="assets/img/integ-sala3.jpg" alt="Sala de atendimento" loading="lazy">
+            <img src="assets/img/integ-sala4.jpg" alt="Sala de atendimento" loading="lazy">
+            <img src="assets/img/integ-sala1.jpg" alt="Sala de atendimento" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="unidade" data-unidade-painel="intens" hidden>
+        <div class="grid-2">
+          <div>
+            <span class="selo" style="--c:var(--rosa)">Desde 2023</span>
+            <h3>Intervenção baseada em <em>evidências</em>.</h3>
+            <p>Uma clínica dedicada a crianças com transtornos do neurodesenvolvimento, fundamentada na Análise do Comportamento Aplicada (ABA): intervenções intensivas, individualizadas e pautadas em evidências científicas, voltadas a habilidades funcionais e à autonomia.</p>
+            <ol class="passos-mini">
+              <li><b>Avaliação comportamental aprofundada</b> com protocolos padronizados.</li>
+              <li><b>Plano Terapêutico Individualizado (PTI)</b> com metas claras, mensuráveis e em pequenos passos.</li>
+              <li><b>Sessões estruturadas e naturalistas</b>, usando o brincar e situações reais.</li>
+              <li><b>Registro sistemático e supervisão</b> para ajustes precisos de conduta.</li>
+              <li><b>Família e escola alinhadas</b> para manter as conquistas na rotina.</li>
+            </ol>
+            <p class="pequeno"><b>Áreas do PTI:</b> comunicação, interação social, autorregulação, atividades de vida diária, habilidades pré-acadêmicas e acadêmicas.</p>
+            <div class="chips"><span>Psicologia</span><span>Terapia Ocupacional e Integração Sensorial</span><span>Fonoaudiologia</span><span>Fisioterapia</span><span>Psicomotricidade</span><span>Musicoterapia Neurológica</span><span>Psicopedagogia</span><span>Terapia Snoezelen</span><span>Jiu-jítsu Inclusivo</span></div>
+          </div>
+          <div class="galeria g6">
+            <figure><img src="assets/img/int-sala-mar.png" alt="Sala de atendimento" loading="lazy"><figcaption>Sala de atendimento</figcaption></figure>
+            <figure><img src="assets/img/int-integracao.png" alt="Sala de integração sensorial" loading="lazy"><figcaption>Integração sensorial</figcaption></figure>
+            <figure><img src="assets/img/int-snoezelen.png" alt="Sala multissensorial Snoezelen" loading="lazy"><figcaption>Sala Snoezelen</figcaption></figure>
+            <figure><img src="assets/img/int-motor.png" alt="Espaço de psicomotricidade" loading="lazy"><figcaption>Psicomotricidade</figcaption></figure>
+            <figure><img src="assets/img/int-sala-savana.png" alt="Sala de atendimento" loading="lazy"><figcaption>Sala de atendimento</figcaption></figure>
+            <figure><img src="assets/img/int-sala-flores.png" alt="Sala de atendimento" loading="lazy"><figcaption>Sala de atendimento</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="unidade" data-unidade-painel="pedia" hidden>
+        <div class="grid-2">
+          <div>
+            <span class="selo" style="--c:var(--rosa)">Terapias Intensivas</span>
+            <h3>PediaSuit: intensidade a favor do <em>movimento</em>.</h3>
+            <p>Protocolo de fisioterapia intensiva para a reabilitação neuromotora de crianças com alterações no desenvolvimento motor. Combina uma veste terapêutica, uma unidade de exercícios com polias e elásticos e um programa de alta frequência. A repetição intensiva estimula a neuroplasticidade, a capacidade do sistema nervoso de criar novos caminhos para aprender.</p>
+            <div class="mini-cards">
+              <div><b>A veste</b><span>Colete, short e faixas ligados por elásticos, que alinham o corpo e dão estabilidade.</span></div>
+              <div><b>A unidade de exercícios</b><span>Estrutura em gaiola com polias, cordas e elásticos para treinar com segurança.</span></div>
+              <div><b>A intensidade</b><span>Sessões longas e frequentes, organizadas em ciclos.</span></div>
+            </div>
+            <p class="pequeno"><b>Como funciona:</b> avaliação fisioterapêutica, plano individualizado, ciclo intensivo (no formato tradicional, algumas horas por dia, cinco dias por semana, ao longo de algumas semanas, sempre ajustado à tolerância de cada paciente) e reavaliação com orientações para manter os resultados.</p>
+            <p class="pequeno"><b>Indicado para:</b> paralisia cerebral, atrasos no desenvolvimento motor, síndromes genéticas como a síndrome de Down, lesões e condições neurológicas, alterações de equilíbrio e coordenação.</p>
+            <p class="pequeno"><b>O que se busca:</b> alinhamento postural e controle de tronco, força e resistência, equilíbrio e coordenação, marcos motores como sentar, ficar em pé e andar, e mais autonomia no dia a dia.</p>
+            <p class="pequeno nota">A indicação depende de avaliação fisioterapêutica e liberação médica. O protocolo complementa, e não substitui, o acompanhamento médico e as demais terapias.</p>
+          </div>
+          <div class="galeria g3">
+            <img src="assets/img/pediasuit-2.jpg" alt="Atendimento com veste terapêutica" loading="lazy">
+            <img src="assets/img/pediasuit-1.jpg" alt="Atendimento com veste terapêutica" loading="lazy">
+            <img src="assets/img/pediasuit-3.jpg" alt="Unidade de exercícios do PediaSuit" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="unidade" data-unidade-painel="caes" hidden>
+        <div class="grid-2 alinhar-c">
+          <div>
+            <span class="selo" style="--c:var(--rosa)">Suporte emocional animal</span>
+            <h3>Conheça <em>Denver</em> e <em>Tiana</em>.</h3>
+            <p>A unidade Terapias Intensivas conta com dois cães adestrados e certificados para o acompanhamento de crianças, como recurso complementar às intervenções convencionais.</p>
+            <p>A presença do cão reduz a ansiedade, favorece a regulação emocional e funciona como ponte entre a criança e a equipe, aumentando a motivação para participar das atividades.</p>
+          </div>
+          <div class="caes">
+            <figure><img src="assets/img/denver.png" alt="Denver, cão de suporte emocional" loading="lazy"><figcaption>Denver</figcaption></figure>
+            <figure><img src="assets/img/tiana.jpg" alt="Tiana, cão de suporte emocional" loading="lazy"><figcaption>Tiana</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- social -->
+    <div class="social revelar">
+      <div>
+        <p class="kicker branco">Responsabilidade social</p>
+        <h3>Excelência clínica com <em>compromisso social</em>.</h3>
+      </div>
+      <div class="social-itens">
+        <div><b>Atendimentos gratuitos</b><span>Selecionados atendimentos a pacientes sem convênio ou sem condições financeiras.</span></div>
+        <div><b>Corridas de conscientização</b><span>Participação em corridas municipais de conscientização sobre o autismo.</span></div>
+        <div><b>Arrecadação de alimentos</b><span>Campanhas em apoio a famílias em situação de vulnerabilidade.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARCEIROS -->
+<section class="secao secao-areia" id="parceiros">
+  <div class="wrap">
+    <p class="kicker revelar">Para parceiros, convênios e equipes médicas</p>
+    <div class="grid-2 topo-secao">
+      <h2 class="revelar">Complementares ao<br>cuidado <em>médico</em>.</h2>
+      <p class="revelar">Os serviços das três unidades atuam de maneira complementar ao seguimento médico e às demais intervenções indicadas. A articulação interdisciplinar permite alinhar objetivos, acompanhar a funcionalidade e identificar necessidades de apoio, respeitando consentimento, privacidade e limites profissionais.</p>
+    </div>
+    <div class="diferenciais">
+      <div class="revelar" style="--c:var(--teal)"><span>01</span><b>Planos individualizados</b><p>Objetivos definidos a partir de avaliação funcional e das prioridades de cada paciente e família.</p></div>
+      <div class="revelar" style="--c:var(--rosa)"><span>02</span><b>Evidência e mensuração</b><p>Intervenções pautadas em evidências científicas, com registro sistemático e análise contínua dos dados.</p></div>
+      <div class="revelar" style="--c:var(--roxo)"><span>03</span><b>Equipe transdisciplinar</b><p>Discussões de caso e reuniões multiprofissionais que mantêm a conduta alinhada entre todas as áreas.</p></div>
+      <div class="revelar" style="--c:var(--verde)"><span>04</span><b>Continuidade do cuidado</b><p>Uma rede que acompanha o paciente da infância à vida adulta, sem rupturas no histórico terapêutico.</p></div>
+    </div>
+    <div class="convenios revelar">
+      <p class="kicker roxo">Convênios atendidos pelo Grupo Stimulus</p>
+      <div class="convenios-faixa">
+        <div class="convenios-trilho">
+          <span>AmheMed</span><span>APAS</span><span>Bradesco Saúde</span><span>Funcesp</span><span>Medicare</span><span>Mediservice</span><span>NotreDame Intermédica</span><span>Proasa</span><span>Vivest</span>
+          <span aria-hidden="true">AmheMed</span><span aria-hidden="true">APAS</span><span aria-hidden="true">Bradesco Saúde</span><span aria-hidden="true">Funcesp</span><span aria-hidden="true">Medicare</span><span aria-hidden="true">Mediservice</span><span aria-hidden="true">NotreDame Intermédica</span><span aria-hidden="true">Proasa</span><span aria-hidden="true">Vivest</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="secao" id="duvidas">
+  <div class="wrap estreito-wrap">
+    <p class="kicker centro revelar">Perguntas frequentes</p>
+    <h2 class="centro revelar">Toda dúvida é <em>bem-vinda</em>.</h2>
+    <div class="faq revelar">
+      <details>
+        <summary>Para quem é o Instituto Stimulus?</summary>
+        <p>Para jovens e adultos com atrasos no desenvolvimento, especialmente aqueles que já não se encaixam no fluxo e na dinâmica de uma clínica infantil e precisam de um ambiente compatível com a sua fase de vida.</p>
+      </details>
+      <details>
+        <summary>Como é organizada a rotina?</summary>
+        <p>Em turnos estruturados de quatro horas, com acolhimento e convivência mediada, atividades pedagógicas e cognitivas, experiências coletivas, alimentação e vida social, e momentos de descanso.</p>
+      </details>
+      <details>
+        <summary>Quem define os objetivos de cada pessoa?</summary>
+        <p>Os objetivos nascem do projeto de vida, construído a partir de avaliação funcional, dos interesses e das prioridades da própria pessoa, em diálogo com a sua rede de apoio. O projeto é revisado periodicamente.</p>
+      </details>
+      <details>
+        <summary>A família participa do processo?</summary>
+        <p>Sim. A rede de apoio faz parte da construção do projeto de vida, e o trabalho também prepara o entorno (casa, trabalho e comunidade) para uma inclusão efetiva e respeitosa.</p>
+      </details>
+      <details>
+        <summary>O Instituto substitui o acompanhamento médico?</summary>
+        <p>Não. O trabalho é complementar ao seguimento médico e às demais intervenções indicadas, com articulação interdisciplinar sempre que necessário.</p>
+      </details>
+      <details>
+        <summary>Já sou paciente de outra unidade Stimulus. Preciso começar do zero?</summary>
+        <p>Não. As unidades funcionam de forma articulada, com histórico e equipe alinhados, para que a transição aconteça sem rupturas.</p>
+      </details>
+      <details>
+        <summary>Como faço para conhecer o espaço?</summary>
+        <p>Fale com a nossa equipe pelo WhatsApp ou pelo formulário abaixo. Vamos combinar o melhor momento para apresentar o Instituto e conversar com calma.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="fita fita-roxa" aria-hidden="true"><div class="fita-trilho"><span>pequenas conquistas</span><i></i><span>grande progresso</span><i></i><span>autonomia</span><i></i><span>pertencimento</span><i></i><span>vida adulta</span><i></i><span>pequenas conquistas</span><i></i><span>grande progresso</span><i></i><span>autonomia</span><i></i><span>pertencimento</span><i></i><span>vida adulta</span><i></i></div></div>
+<!-- CONTATO -->
+<section class="secao secao-roxo contato" id="contato">
+  <div class="contato-bolhas" aria-hidden="true">
+    <i style="--c:var(--rosa);--s:280px;right:-90px;top:-110px"></i>
+    <i style="--c:var(--ciano);--s:110px;right:200px;top:-30px"></i>
+    <i style="--c:var(--amarelo);--s:64px;right:170px;top:110px"></i>
+    <i style="--c:var(--verde);--s:30px;right:260px;top:80px"></i>
+  </div>
+  <div class="wrap grid-2">
+    <div class="revelar">
+      <p class="kicker amarelo">Vamos conversar?</p>
+      <h2>Pequenas conquistas<br>são um <em>grande progresso</em>.</h2>
+      <p class="lead">Conte um pouco sobre você. A nossa equipe responde pelo WhatsApp e combina uma visita sem compromisso.</p>
+      <dl class="contato-dados">
+        <div><dt>Telefone</dt><dd><a href="tel:+551533342050">(15) 3334-2050</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5515996465926" target="_blank" rel="noopener">(15) 99646-5926</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contato@stimulusterapias.com.br">contato@stimulusterapias.com.br</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/stimulusterapiasintegradas/" target="_blank" rel="noopener">@stimulusterapiasintegradas</a></dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, das 8h às 18h30</dd></div>
+      </dl>
+    </div>
+    <form class="form revelar" id="form" novalidate>
+      <p class="form-titulo">Mande uma mensagem</p>
+      <label>Seu nome<input type="text" name="nome" id="fNome" autocomplete="name" required></label>
+      <fieldset>
+        <legend>Eu sou</legend>
+        <div class="opcoes">
+          <label><input type="radio" name="perfil" value="da família de um jovem ou adulto" checked><span>Da família</span></label>
+          <label><input type="radio" name="perfil" value="a pessoa que quer participar"><span>Quero participar</span></label>
+          <label><input type="radio" name="perfil" value="profissional ou parceiro"><span>Profissional</span></label>
+        </div>
+      </fieldset>
+      <label>Sobre o que você quer conversar?
+        <select name="assunto" id="fAssunto">
+          <option>Quero agendar uma visita</option>
+          <option>Quero entender como funciona</option>
+          <option>Tenho dúvidas sobre a transição da clínica infantil</option>
+          <option>Quero falar sobre parcerias</option>
+        </select>
+      </label>
+      <label>Mensagem (opcional)<textarea name="msg" id="fMsg" rows="3"></textarea></label>
+      <a class="btn btn-amarelo" id="fEnviar" href="https://wa.me/5515996465926" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      <p class="form-erro" id="fErro" role="alert"></p>
+    </form>
+  </div>
+
+  <div class="wrap enderecos revelar" id="unidades">
+    <p class="kicker amarelo">Nossas unidades em Tatuí</p>
+    <div class="enderecos-grid">
+      <div class="endereco destaque" style="--c:var(--amarelo)">
+        <span class="endereco-tag">Você está aqui</span>
+        <b>Instituto Stimulus</b>
+        <small>Jovens e adultos</small>
+        <p>Rua Quim Quevedo, 436<br>Chácara Junqueira, Tatuí, SP</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Quim+Quevedo,+436,+Ch%C3%A1cara+Junqueira,+Tatu%C3%AD,+SP" target="_blank" rel="noopener">Como chegar ↗</a>
+      </div>
+      <div class="endereco" style="--c:var(--ciano)">
+        <b>Stimulus Terapias Integradas</b>
+        <small>Crianças e adultos</small>
+        <p data-pendente>Endereço a confirmar</p>
+      </div>
+      <div class="endereco" style="--c:var(--rosa)">
+        <b>Stimulus Terapias Intensivas</b>
+        <small>Crianças e pré-adolescentes</small>
+        <p data-pendente>Endereço a confirmar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape-grid">
+    <img src="assets/instituto-stimulus-branco.svg" alt="Instituto Stimulus" class="rodape-logo">
+    <div>
+      <p>O Instituto Stimulus faz parte do <b>Grupo Stimulus</b>, ao lado da Stimulus Terapias Integradas e da Stimulus Terapias Intensivas, em Tatuí, SP.</p>
+      <p class="rodape-nota">*Imagens do Instituto produzidas por inteligência artificial, resguardando a privacidade dos integrantes.</p>
+    </div>
+    <a href="#inicio" class="rodape-topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="zap" href="https://wa.me/5515996465926?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Instituto%20Stimulus." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+<!-- Acessibilidade -->
+<div class="a11y" id="a11y">
+  <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPainel" aria-label="Opções de acessibilidade">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M4 8.5l8 1.5 8-1.5M12 10v5l-3 6M12 15l3 6"/></svg>
+  </button>
+  <div class="a11y-painel" id="a11yPainel" hidden>
+    <p class="a11y-titulo">Deixe o site do seu jeito</p>
+    <div class="a11y-linha">
+      <span>Tamanho do texto</span>
+      <div class="a11y-fonte"><button data-fonte="-1" aria-label="Diminuir texto">A−</button><button data-fonte="0" aria-label="Texto padrão">A</button><button data-fonte="1" aria-label="Aumentar texto">A+</button></div>
+    </div>
+    <label class="a11y-chave"><input type="checkbox" id="optFacil"><span class="trilho"></span><span><b>Leitura fácil</b><small>mostra resumos em palavras simples</small></span></label>
+    <label class="a11y-chave"><input type="checkbox" id="optCalmo"><span class="trilho"></span><span><b>Modo calmo</b><small>sem movimento e com cores suaves</small></span></label>
+    <label class="a11y-chave"><input type="checkbox" id="optContraste"><span class="trilho"></span><span><b>Alto contraste</b><small>texto mais forte e fundo claro</small></span></label>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
